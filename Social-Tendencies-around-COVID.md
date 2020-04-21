@@ -16,6 +16,7 @@ A deeper visualization of the mindsets and social moods gathered from the tweets
 Some other interesting tendencies - People are resolving to new hobbies/tik-tok challenges/innovative past times etc. It would be great if we can tell
 * Who are the First-timers? - First time trying Cooking/Singing/Piano/Guitar/Books/Meditation
 * Do a location-wise analysis of where and what challenges were the most trending and famous around the world
+* Work from home, work setup
 * ADD MORE
 
 ***
