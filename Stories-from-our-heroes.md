@@ -5,7 +5,7 @@ Our idea is to bring out their stories and help them get the love and attention 
 
 ### Yet another platform?
 
-Not really, while they can post and get their stories lost in other social platforms we will focus on bringing out all the stories and their voices heard. There are already reddit threads, eg. r/talesfromhealthcare where people are posting stuff.
+**Not really**, while they can post and get their stories lost in other social platforms we will focus on bringing out all the stories and their voices heard. There are already reddit threads, eg. [r/talesfromhealthcare/](https://www.reddit.com/r/talesfromhealthcare/) where people are posting stuff.
 
 ***
 
